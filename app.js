@@ -58,11 +58,23 @@ function render() {
       card.querySelector(".accent").textContent = v.type;
       card.querySelector("strong").textContent = v.title;
       card.querySelector("small:last-child").textContent = meta(v);
-      card.onclick = () => {
+      const img = card.querySelector("img");
+      img.onload = () => img.parentElement.style.setProperty("--poster", 'url("' + img.src + '")');
+      img.onerror = () => {
+        if (img.src === v.thumbnail) img.hidden = true;
+        else img.src = v.thumbnail;
+      };
+      img.src = "./thumbs/" + v.id + ".jpg";
+      card.querySelector(".duration").textContent = v.length || "";
+      const download = card.querySelector(".download");
+      download.href = v.download;
+      download.setAttribute("aria-label", "Download " + v.title);
+      card.querySelector(".watch").onclick = () => {
+        $("#player .download").href = v.download;
         $("#player h2").textContent = v.title;
         $("#player p").textContent = meta(v);
         video.src = v.preview;
-        $("#player a").href = v.preview.replace("/preview", "/view");
+        $("#player a:not(.download)").href = v.preview.replace("/preview", "/view");
         player.showModal();
       };
       return card;
@@ -154,6 +166,11 @@ function cardData(v) {
   if (url.origin !== "https://drive.google.com" || !id || !/^[a-zA-Z0-9_-]+$/.test(id)) throw Error();
   const preview = new URL("https://drive.google.com/file/d/" + id + "/preview");
   if (url.searchParams.has("resourcekey")) preview.searchParams.set("resourcekey", url.searchParams.get("resourcekey"));
-  return {...v, title:v.title || v.type, preview:preview.href};
+  const params = new URLSearchParams(preview.search);
+  params.set("id", id);
+  return {...v, id, title:v.title || v.type, preview:preview.href,
+    thumbnail:"https://drive.google.com/thumbnail?" + params + "&sz=w640",
+    download:"https://drive.google.com/uc?export=download&" + params
+  };
 }
 load();

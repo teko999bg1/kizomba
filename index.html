@@ -112,13 +112,22 @@
       allow="autoplay; fullscreen"
     ></iframe
     ><a target="_blank" rel="noopener noreferrer">Open in Google Drive ↗</a>
+    <a class="download" target="_blank" rel="noopener noreferrer">↓ Download</a>
   </dialog>
-  <template
-    ><button class="card">
-      <span class="play" aria-hidden="true">▶</span>
-      <div>
-        <small class="accent"></small><strong></strong><small></small>
-      </div></button
-  ></template>
+  <template>
+    <article class="card">
+      <button class="watch">
+        <span class="play">
+          <img alt="" loading="lazy" referrerpolicy="no-referrer">
+          <span class="duration"></span>
+          <span class="icon" aria-hidden="true">▶</span>
+        </span>
+        <span class="details">
+          <small class="accent"></small><strong></strong><small></small>
+        </span>
+      </button>
+      <a class="download" target="_blank" rel="noopener noreferrer">↓ Download</a>
+    </article>
+  </template>
   <script src="./app.js"></script>
 </html>
