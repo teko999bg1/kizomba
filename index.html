@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Kizomba Vault</title>
+  <link rel="stylesheet" href="./style.css">
+  <header>
+    <svg
+      width="32"
+      height="32"
+      viewBox="0 0 32 32"
+      stroke="#ff829d"
+      stroke-width="4"
+      stroke-linecap="round"
+    >
+      <path d="M3 14v5M10 6v20M17 11v11M24 3v26M31 14v4" /></svg
+    ><b>Kizomba <span>Vault</span></b
+    ><button class="primary" id="add">＋ Add video</button>
+  </header>
+  <main>
+    <h1>Video library</h1>
+    <nav>
+      <button aria-pressed="true">All videos</button
+      ><button>Short move instruction</button><button>Dance demo</button>
+    </nav>
+    <div class="row">
+      <input
+        type="search"
+        id="search"
+        placeholder="Search videos or instructors…"
+        aria-label="Search"
+      />
+      <select id="teacher" aria-label="Instructor">
+        <option value="">All instructors</option>
+      </select>
+      <input type="date" id="day" aria-label="Recording date" />
+      <select id="sort" aria-label="Sort videos">
+        <option>Newest first</option>
+        <option>Oldest first</option>
+        <option>Largest first</option>
+        <option>Smallest first</option>
+        <option>Instructor A–Z</option>
+      </select>
+      <button class="plain" id="reset">Reset</button>
+    </div>
+    <p id="count" aria-live="polite"></p>
+    <section></section>
+    <div class="empty" hidden>
+      <svg width="64" height="64" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="31" fill="#482535" />
+        <path d="M26 20L45 32 26 44Z" fill="#ff829d" />
+      </svg>
+      <h2></h2>
+      <p></p>
+      <button class="primary"></button>
+    </div>
+  </main>
+  <dialog id="addLink">
+    <button class="plain" aria-label="Close">×</button>
+    <h2>Add video</h2>
+    <p>Changes stay in this tab until you refresh. Replace videos.json in GitHub to publish your downloaded catalogue.</p><form>
+      <label
+        >Google Drive sharing link<input
+          name="link"
+          type="url"
+          required
+          placeholder="https://drive.google.com/file/d/…/view"
+      /></label>
+      <label>Title (optional)<input name="title" maxlength="120" /></label>
+      <label
+        >Video type<select name="type">
+          <option>Short move instruction</option>
+          <option>Dance demo</option>
+        </select></label
+      >
+      <label
+        >Instructor 1<select name="instructor1" required>
+          <option value="">Select instructor</option>
+        </select></label
+      >
+      <label
+        >Instructor 2<select name="instructor2">
+          <option value="">None</option>
+        </select></label
+      >
+      <label>Recording date<input type="date" name="date" required /></label>
+      <label
+        >Duration (optional)<input
+          name="length"
+          placeholder="mm:ss"
+          pattern="[0-9]+:[0-5][0-9]"
+      /></label>
+      <label
+        >Size in MB (optional)<input
+          type="number"
+          step="any"
+          min="0.001"
+          name="size"
+      /></label>
+      <output id="error"></output><button class="primary">Download videos.json</button>
+    </form>
+  </dialog>
+  <dialog id="player">
+    <button class="plain" aria-label="Close">×</button>
+    <h2></h2>
+    <p></p>
+    <iframe
+      title="Google Drive video"
+      allowfullscreen
+      allow="autoplay; fullscreen"
+    ></iframe
+    ><a target="_blank" rel="noopener noreferrer">Open in Google Drive ↗</a>
+  </dialog>
+  <template
+    ><button class="card">
+      <span class="play" aria-hidden="true">▶</span>
+      <div>
+        <small class="accent"></small><strong></strong><small></small>
+      </div></button
+  ></template>
+  <script src="./app.js"></script>
+</html>

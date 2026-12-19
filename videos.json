@@ -1,0 +1,222 @@
+{
+    "instructors": [
+        "Yami",
+        "Kali",
+        "Hristo",
+        "Rali",
+        "Billy",
+        "Toni"
+    ],
+    "videos": [
+        {
+            "type": "Dance demo",
+            "title": "20241011_192156",
+            "instructor1": "Billy",
+            "instructor2": "Toni",
+            "size": 183.4,
+            "link": "https://drive.google.com/file/d/1tSMlbiIHORMv5w99oUY9s5japQomHcpo/view",
+            "length": "01:29",
+            "date": "2024-10-11"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260604_214033",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 96.8,
+            "link": "https://drive.google.com/file/d/1qg2jBd35jewvJ7j78NwtVSJsKMEn0m-h/view",
+            "length": "00:17",
+            "date": "2026-06-04"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260604_214133",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 739.3,
+            "link": "https://drive.google.com/file/d/1I-mlR2KkdZxYYiWxGHLBXQajRQdKYmmh/view",
+            "length": "02:09",
+            "date": "2026-06-04"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260604_225243",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 192.1,
+            "link": "https://drive.google.com/file/d/1_sPJ1KlmMb2FpeLVkASgWLr5HyPuKOyq/view",
+            "length": "00:33",
+            "date": "2026-06-04"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260618_224620",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 191.1,
+            "link": "https://drive.google.com/file/d/1qVg8MCrmMgj6hMaipEO9UrVoXW5l_0_L/view",
+            "length": "00:33",
+            "date": "2026-06-18"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260618_224728",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 735.5,
+            "link": "https://drive.google.com/file/d/1puyhbtY1QYXwitFhR7K66o50D-bD14nF/view",
+            "length": "02:08",
+            "date": "2026-06-18"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260806_213956",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 969.2,
+            "link": "https://drive.google.com/file/d/1tZq31yHc2S0U40tZHuEIGJu93vWVsjTw/view",
+            "length": "02:49",
+            "date": "2026-08-06"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260806_225432",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 90.5,
+            "link": "https://drive.google.com/file/d/1ndCEb-OPFLngir6NftVBg4lDOg4Bglwy/view",
+            "length": "00:16",
+            "date": "2026-08-06"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260806_225450",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 69.1,
+            "link": "https://drive.google.com/file/d/1XCuUrl4pQ-B5vG2kge_JMePe8b8zdF12/view",
+            "length": "00:12",
+            "date": "2026-08-06"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260807_231751",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1070.0,
+            "link": "https://drive.google.com/file/d/1gSxqMOvTqOsYqoUwG_CQnt0ty7HREztX/view",
+            "length": "03:10",
+            "date": "2026-08-07"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260813_224252",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 687.8,
+            "link": "https://drive.google.com/file/d/1xQciwJLyTDi3HBKsFwMq0DHwLGXeVmVu/view",
+            "length": "02:00",
+            "date": "2026-08-13"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260820_214426",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1340.0,
+            "link": "https://drive.google.com/file/d/1yTftvfERLmP9lYehSBO3kknjrF0dDyT_/view",
+            "length": "03:59",
+            "date": "2026-08-20"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20260820_225304",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 85.7,
+            "link": "https://drive.google.com/file/d/1rG1voV3ze4CZfMrxvjv3N_flXfc_dlan/view",
+            "length": "00:15",
+            "date": "2026-08-20"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20260820_225334",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1420.0,
+            "link": "https://drive.google.com/file/d/1CqnW6I_vr52Q2nT3YCzkNb9gKCM2cGkD/view",
+            "length": "04:15",
+            "date": "2026-08-20"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20261203_214142",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1390.0,
+            "link": "https://drive.google.com/file/d/12Pr-NcN6KHAIgBHqJE-M6SknFJhJbxLY/view",
+            "length": "04:08",
+            "date": "2026-12-03"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20261206_201902",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 312.8,
+            "link": "https://drive.google.com/file/d/1dbTdNbytCJGNQ9xeDSbnAPThr3Ut2fqA/view",
+            "length": "00:54",
+            "date": "2026-12-06"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20261206_201957",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 145.7,
+            "link": "https://drive.google.com/file/d/1_C6BpgHWZS7xCJdgTf2WpECKBEa9rGg9/view",
+            "length": "00:25",
+            "date": "2026-12-06"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20261206_202142",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1500.0,
+            "link": "https://drive.google.com/file/d/1tFb6wA2FsS19cCq1NPi7uUbzaTe2bhBC/view",
+            "length": "04:26",
+            "date": "2026-12-06"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20261210_214453",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 1400.0,
+            "link": "https://drive.google.com/file/d/1qdDZMUU-9auqTEruN-vDIfhhq7vDENcE/view",
+            "length": "04:09",
+            "date": "2026-12-10"
+        },
+        {
+            "type": "Short move instruction",
+            "title": "20261210_224743",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 149.3,
+            "link": "https://drive.google.com/file/d/1Wdjv_r4ivDTfjz2tNeRkCNX6I8bztL9G/view",
+            "length": "00:26",
+            "date": "2026-12-10"
+        },
+        {
+            "type": "Dance demo",
+            "title": "20261210_224924",
+            "instructor1": "Yami",
+            "instructor2": "Kali",
+            "size": 908.0,
+            "link": "https://drive.google.com/file/d/1DpGTpWriHjhwZLjKhzOOBe26FYgm0_GT/view",
+            "length": "02:38",
+            "date": "2026-12-10"
+        }
+    ]
+}
